@@ -8,7 +8,7 @@ Map data: geoBoundaries (CC BY 4.0).
 
 ## Open source
 
-- Code: [MIT](LICENSE). Written travel content: CC BY 4.0. Credited photos stay with their photographers.
+- Code: [MIT](LICENSE). Written travel content: CC BY 4.0. Credited photos stay with their photographers. Details: [NOTICE.md](NOTICE.md).
 - The name, logo and domains are not licensed: build your own site from the code, under your own brand.
 - Want to fix a guide, add a place or translate a page? See [CONTRIBUTING.md](CONTRIBUTING.md) (বাংলায়).
 

@@ -2,6 +2,7 @@
   "name": "ghure-dekha-bangladesh",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "web-push": "^3.6.7"

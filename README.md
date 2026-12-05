@@ -6,6 +6,12 @@ Static site: pick the districts you have visited, add your name and photo, downl
 
 Map data: geoBoundaries (CC BY 4.0).
 
+## Open source
+
+- Code: [MIT](LICENSE). Written travel content: CC BY 4.0. Credited photos stay with their photographers.
+- The name, logo and domains are not licensed: build your own site from the code, under your own brand.
+- Want to fix a guide, add a place or translate a page? See [CONTRIBUTING.md](CONTRIBUTING.md) (বাংলায়).
+
 ## Tracking (Meta Pixel)
 
 Every page loads `/gd-meta.js` from `<head>`: `<script src="/gd-meta.js" defer></script>` (also the /m/ share page in `api/map.js`).

@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 Ghure Dekha Bangladesh (ghuredekhabangladesh.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+What this licence covers / এই লাইসেন্স কীসের জন্য
+
+- The MIT licence above covers the source code: HTML, CSS, JavaScript and the
+  files in api/.
+- Written travel content (district guides, trip plans, quiz questions, text
+  in data.js and the jela/, zila/, upazila and country pages) is licensed
+  under Creative Commons Attribution 4.0 (CC BY 4.0):
+  https://creativecommons.org/licenses/by/4.0/
+  Credit: "ঘুরে দেখা বাংলাদেশ - ghuredekhabangladesh.com".
+- Map boundary data comes from geoBoundaries and stays under its own
+  CC BY 4.0 licence.
+- Photos credited to a photographer belong to that photographer and are NOT
+  covered by this licence. Photos and names that visitors upload are not part
+  of this repository.
+- The name "ঘুরে দেখা বাংলাদেশ" / "Ghure Dekha Bangladesh", its logo and its
+  domains are not licensed. You may use the code to build your own site, but
+  please give it your own name and branding.
